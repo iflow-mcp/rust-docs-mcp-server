@@ -1,5 +1,5 @@
 {
-	"name": "rust-docs-mcp-server",
+	"name": "@iflow-mcp/rust-docs-mcp-server",
 	"version": "1.0.0",
 	"description": "MCP server for accessing Rust documentation from docs.rs",
 	"module": "index.ts",
