@@ -4,8 +4,13 @@ import pino from "pino";
 export const logger = pino({
 	level: process.env.LOG_LEVEL || "warn",
 	transport: {
-		target: "pino/file",
-		options: { destination: 2 }, // stderr
+		target: "pino-pretty",
+		options: {
+			destination: 2, // stderr
+			sync: true, // 使用同步模式避免 flushSync 超时
+			colorize: false,
+			translateTime: 'SYS:standard'
+		},
 	},
 	timestamp: pino.stdTimeFunctions.isoTime,
 	formatters: {
